@@ -1,0 +1,97 @@
+Test Suite Started
+Load the HomePage of the website
+Launching Browser for CHROME
+Visiting the website https://automationpractice.techwithjatin.com/
+loginExcelTest
+Verifies with the valid user is able to login into the application
+[e2e, sanity]
+Trying to perform click to go Sign in Page
+Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign in')]
+Element found and clicking
+Finding Element with the locatorBy.id: email
+Element found and now entering text email
+Finding Element with the locatorBy.id: passwd
+Element found and now entering text password
+Finding Element with the locatorBy.id: SubmitLogin
+Element found and clicking
+Finding Element with the locatorBy.xpath: //a[@title="View my customer account"]//span
+loginExcelTest SKIPPED
+Load the HomePage of the website
+Launching Browser for CHROME
+Visiting the website https://automationpractice.techwithjatin.com/
+loginExcelTest
+Verifies with the valid user is able to login into the application
+[e2e, sanity]
+Trying to perform click to go Sign in Page
+Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign in')]
+Element found and clicking
+Finding Element with the locatorBy.id: email
+Element found and now entering text email
+Finding Element with the locatorBy.id: passwd
+Element found and now entering text password
+Finding Element with the locatorBy.id: SubmitLogin
+Element found and clicking
+Finding Element with the locatorBy.xpath: //a[@title="View my customer account"]//span
+loginExcelTest SKIPPED
+Load the HomePage of the website
+Launching Browser for CHROME
+Visiting the website https://automationpractice.techwithjatin.com/
+loginExcelTest
+Verifies with the valid user is able to login into the application
+[e2e, sanity]
+Trying to perform click to go Sign in Page
+Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign in')]
+Element found and clicking
+Finding Element with the locatorBy.id: email
+Element found and now entering text email
+Finding Element with the locatorBy.id: passwd
+Element found and now entering text password
+Finding Element with the locatorBy.id: SubmitLogin
+Element found and clicking
+Finding Element with the locatorBy.xpath: //a[@title="View my customer account"]//span
+loginExcelTest SKIPPED
+Load the HomePage of the website
+Launching Browser for CHROME
+Visiting the website https://automationpractice.techwithjatin.com/
+loginExcelTest
+Verifies with the valid user is able to login into the application
+[e2e, sanity]
+Trying to perform click to go Sign in Page
+Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign in')]
+Element found and clicking
+Finding Element with the locatorBy.id: email
+Element found and now entering text email
+Finding Element with the locatorBy.id: passwd
+Element found and now entering text password
+Finding Element with the locatorBy.id: SubmitLogin
+Element found and clicking
+Finding Element with the locatorBy.xpath: //a[@title="View my customer account"]//span
+loginExcelTest FAILED
+no such element: Unable to locate element: {"method":"xpath","selector":"//a[@title="View my customer account"]//span"}
+  (Session info: chrome=145.0.7632.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ff8f7c92a9a6ccc5b7adf8cb8cc61a50, findElement {using=xpath, value=//a[@title="View my customer account"]//span}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\adars\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62377}, goog:processID: 22052, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62377/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ff8f7c92a9a6ccc5b7adf8cb8cc61a50
+Load the HomePage of the website
+Launching Browser for CHROME
+Visiting the website https://automationpractice.techwithjatin.com/
+loginExcelTest
+Verifies with the valid user is able to login into the application
+[e2e, sanity]
+Trying to perform click to go Sign in Page
+Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign in')]
+Element found and clicking
+Finding Element with the locatorBy.id: email
+Element found and now entering text kefey49924@hopesx.com
+Finding Element with the locatorBy.id: passwd
+Element found and now entering text Passingword
+Finding Element with the locatorBy.id: SubmitLogin
+Element found and clicking
+Finding Element with the locatorBy.xpath: //a[@title="View my customer account"]//span
+Element found and now returning the visible text 
+loginExcelTest PASSED
+Test Suite Completed
